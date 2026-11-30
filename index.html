@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GameZone: descubre videojuegos, consulta su ficha y compara tus próximos títulos favoritos.">
+  <meta property="og:title" content="GameZone — Descubre tu próximo juego favorito">
+  <meta property="og:description" content="Catálogo, comparativas y novedades sobre videojuegos.">
+  <title>Inicio | GameZone</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="GameZone, ir al inicio">Game<span>Zone</span></a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-label">Menú</span>
+      </button>
+
+      <nav class="main-nav" id="menu-principal" aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#generos">Géneros</a>
+        <a href="#comparativas">Comparativas</a>
+        <a href="#plataformas">Plataformas</a>
+        <a href="#noticias">Noticias</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titulo-inicio">
+      <div class="hero-content">
+        <p class="eyebrow">Tu guía sencilla de videojuegos</p>
+        <h1 id="titulo-inicio">GameZone: descubre tu próximo juego favorito</h1>
+        <p>Encuentra títulos, conoce sus características y compara opciones antes de elegir.</p>
+        <a class="button" href="#catalogo">Explorar catálogo</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="pixel-grid"></div>
+        <span class="hero-controller">GZ</span>
+      </div>
+    </section>
+
+    <section class="section" id="catalogo" aria-labelledby="titulo-catalogo">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Catálogo</p>
+          <h2 id="titulo-catalogo">Juegos destacados</h2>
+        </div>
+        <label class="search-box">
+          <span>Buscar juego</span>
+          <input id="buscador" type="search" placeholder="Ej. Minecraft" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="game-grid" id="lista-juegos">
+        <article class="game-card" data-nombre="stardew valley" data-genero="simulación rpg">
+          <div class="card-cover cover-stardew" role="img" aria-label="Paisaje de granja inspirado en Stardew Valley"><span>Simulación</span></div>
+          <div class="card-body">
+            <p class="card-meta">PC · Nintendo Switch · PlayStation · Xbox</p>
+            <h3>Stardew Valley</h3>
+            <p>Gestiona una granja, conoce a sus habitantes y vive una aventura a tu ritmo.</p>
+            <button class="text-button" type="button" data-ficha="Stardew Valley">Ver ficha <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="game-card" data-nombre="minecraft" data-genero="sandbox supervivencia">
+          <div class="card-cover cover-minecraft" role="img" aria-label="Paisaje de mundo cúbico inspirado en Minecraft"><span>Sandbox</span></div>
+          <div class="card-body">
+            <p class="card-meta">PC · Consolas · Móvil</p>
+            <h3>Minecraft</h3>
+            <p>Construye, explora y sobrevive en un mundo abierto formado por bloques.</p>
+            <button class="text-button" type="button" data-ficha="Minecraft">Ver ficha <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="game-card" data-nombre="the legend of zelda tears of the kingdom" data-genero="aventura">
+          <div class="card-cover cover-zelda" role="img" aria-label="Paisaje de aventura fantástico inspirado en Zelda"><span>Aventura</span></div>
+          <div class="card-body">
+            <p class="card-meta">Nintendo Switch</p>
+            <h3>The Legend of Zelda: TOTK</h3>
+            <p>Explora cielos y tierras en una aventura de mundos entrelazados.</p>
+            <button class="text-button" type="button" data-ficha="The Legend of Zelda: TOTK">Ver ficha <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-message" id="sin-resultados" hidden>No hay juegos que coincidan con tu búsqueda.</p>
+
+      <dialog id="dialogo-ficha">
+        <button class="dialog-close" type="button" aria-label="Cerrar ficha">×</button>
+        <p class="eyebrow">Ficha del videojuego</p>
+        <h2 id="nombre-ficha">Juego</h2>
+        <p id="descripcion-ficha">Información detallada del juego seleccionado.</p>
+      </dialog>
+    </section>
+
+    <section class="section split-section" id="generos" aria-labelledby="titulo-generos">
+      <div>
+        <p class="eyebrow">Explora</p>
+        <h2 id="titulo-generos">Encuentra tu género</h2>
+        <p class="section-intro">Conoce cada estilo de juego y descubre cuál encaja mejor contigo.</p>
+      </div>
+      <div class="genre-list">
+        <a href="#catalogo"><strong>Acción</strong><span>Reto y reflejos</span></a>
+        <a href="#catalogo"><strong>Aventura</strong><span>Explora historias</span></a>
+        <a href="#catalogo"><strong>RPG</strong><span>Progreso y personajes</span></a>
+        <a href="#catalogo"><strong>Estrategia</strong><span>Planifica tus decisiones</span></a>
+      </div>
+    </section>
+
+    <section class="section" id="comparativas" aria-labelledby="titulo-comparativa">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Comparativas</p>
+          <h2 id="titulo-comparativa">Compara antes de elegir</h2>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>Comparación de videojuegos destacados</caption>
+          <thead>
+            <tr><th scope="col">Juego</th><th scope="col">Género</th><th scope="col">Plataformas</th><th scope="col">Modo</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Stardew Valley</th><td>Simulación / RPG</td><td>PC, consolas y móvil</td><td>Individual y cooperativo</td></tr>
+            <tr><th scope="row">Minecraft</th><td>Sandbox / supervivencia</td><td>PC, consolas y móvil</td><td>Individual y multijugador</td></tr>
+            <tr><th scope="row">Zelda: TOTK</th><td>Aventura</td><td>Nintendo Switch</td><td>Un jugador</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="plataformas" aria-labelledby="titulo-plataformas">
+      <p class="eyebrow">Plataformas</p>
+      <h2 id="titulo-plataformas">Juega donde prefieras</h2>
+      <div class="platform-grid">
+        <article><span aria-hidden="true">PC</span><h3>Ordenador</h3><p>Amplias opciones de rendimiento y personalización.</p></article>
+        <article><span aria-hidden="true">🎮</span><h3>Consolas</h3><p>Una experiencia cómoda desde el sofá y la televisión.</p></article>
+        <article><span aria-hidden="true">MÓVIL</span><h3>Dispositivos móviles</h3><p>Juegos a tu ritmo, estés donde estés.</p></article>
+      </div>
+    </section>
+
+    <section class="section news-section" id="noticias" aria-labelledby="titulo-noticias">
+      <p class="eyebrow">Noticias</p>
+      <h2 id="titulo-noticias">Novedades de demostración</h2>
+      <div class="news-grid">
+        <article><time datetime="2026-11-30">30 nov 2026</time><h3>Nuevo juego añadido al catálogo</h3><p>Explora las nuevas fichas disponibles en GameZone.</p></article>
+        <article><time datetime="2026-11-16">16 nov 2026</time><h3>Guía para elegir género</h3><p>Te ayudamos a encontrar el estilo de juego que mejor encaja contigo.</p></article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacto" aria-labelledby="titulo-contacto">
+      <div>
+        <p class="eyebrow">Contacto</p>
+        <h2 id="titulo-contacto">¿Tienes alguna consulta?</h2>
+        <p>Escríbenos una sugerencia o pregunta sobre GameZone.</p>
+      </div>
+      <form id="formulario" novalidate>
+        <div class="form-row">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" minlength="2" required>
+          <span class="error" id="error-nombre"></span>
+        </div>
+        <div class="form-row">
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" required>
+          <span class="error" id="error-email"></span>
+        </div>
+        <div class="form-row">
+          <label for="tema">Tema</label>
+          <select id="tema" name="tema" required>
+            <option value="">Selecciona una opción</option>
+            <option value="consulta">Consulta general</option>
+            <option value="sugerencia">Sugerencia</option>
+            <option value="error">Avisar de un error</option>
+          </select>
+          <span class="error" id="error-tema"></span>
+        </div>
+        <div class="form-row">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" minlength="10" required></textarea>
+          <span class="error" id="error-mensaje"></span>
+        </div>
+        <button class="button" type="submit">Enviar consulta</button>
+        <p class="form-status" id="estado-formulario" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="index.html">Game<span>Zone</span></a>
+      <p>Proyecto académico · ASIX 2026–2027</p>
+    </div>
+    <nav aria-label="Navegación del pie">
+      <a href="#contacto">Contacto</a>
+      <a href="#titulo-inicio">Acerca de</a>
+      <a href="#noticias">Noticias y fuentes</a>
+    </nav>
+  </footer>
+</body>
+</html>
